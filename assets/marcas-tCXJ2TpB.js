@@ -1,0 +1,1 @@
+import"./auth-D227RLIW.js";import{i as a}from"./crud-D4XYxZiI.js";import"./layout-BWpCkvvH.js";import"./icons-Ct5r0s6X.js";a({titulo:"Marcas",subtitulo:"Cadastro de marcas de veículos",tabela:"marcas",formTitulo:"Dados da marca",campoBusca:"nome",ordem:"nome",selectLista:"id, nome",campos:[{nome:"nome",label:"Nome",obrigatorio:!0}],colunas:[{label:"Nome",valor:o=>o.nome}]});
